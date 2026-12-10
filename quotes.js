@@ -96,3 +96,5 @@ var LOCAL_QUOTES = [
       'Ejecutá hoy mismo esa tarea breve que venís postergando desde hace días.',
   },
 ];
+
+
